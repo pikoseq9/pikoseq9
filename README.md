@@ -13,7 +13,7 @@ Open to backend and full-stack opportunities.
 
 **Security-minded by default.** Encrypted PII at rest (AES-256-GCM), refresh-token rotation, RBAC with server-side ownership checks, rate limiting, CSP. I also built [Cyber Radar](https://github.com/pikoseq9/Cyber-Radar) to track vulnerabilities in the tools I actually use.
 
-**Agentic AI workflows.** I use Claude Code daily and build my own tooling around it: [claude-session-planner](https://github.com/pikoseq9/claude-session-planner) and [Cyber Radar](https://github.com/pikoseq9/Cyber-Radar).
+**Agentic AI workflows.** I use Claude Code daily and build my own tooling around it, from a multi-agent investment research team (Invest Agent) to [claude-session-planner](https://github.com/pikoseq9/claude-session-planner) and [Cyber Radar](https://github.com/pikoseq9/Cyber-Radar). My rule: code does the numbers and filtering, the model only reads and judges.
 
 ## 🛠️ Selected work
 
@@ -21,6 +21,7 @@ Open to backend and full-stack opportunities.
 |---|---|---|
 | **Social Services Appointment System** | Commercial booking and scheduling platform for Social Services Centers, built solo end-to-end: architecture, GDPR-grade data protection and Dockerized production deployment. *(closed source, happy to walk through the architecture)* | NestJS · React · Prisma · PostgreSQL · Docker · Traefik |
 | **[Cyber Radar](https://github.com/pikoseq9/Cyber-Radar)** | Self-hosted security news filter: pick the tools you use and get only the relevant CVEs, CISA KEV entries and advisories on Discord. Urgent alerts arrive instantly, the rest in a daily digest. LLM triage runs sandboxed with no tool access. *(Polish UI)* | SvelteKit · Node.js · SQLite · Claude Code · discord.js |
+| **Invest Agent** | Self-hosted investment research assistant: a deterministic data pipeline scores stocks and ETFs (technical, fundamental and valuation metrics), then a team of Claude agents (macro, fundamentals, bull/bear debate, risk manager, CIO) writes weekly and monthly reports. Personal finances live in a separate YubiKey-protected vault the agents can never read, and that isolation is enforced by tests. *(private)* | SvelteKit · TypeScript · Node.js · SQLite · Claude Code · WebAuthn · discord.js |
 | **[claude-session-planner](https://github.com/pikoseq9/claude-session-planner)** | Budget-aware task planner for Claude Code: scans a repo for pending work and prints a prioritized task queue sized to your budget. | TypeScript · Node.js |
 | **Budget Spy** | SaaS-style household budget tracker: multi-workspace isolation, TOTP 2FA, envelope budgeting, offline PWA. *(private)* | Next.js · Prisma · PostgreSQL |
 
